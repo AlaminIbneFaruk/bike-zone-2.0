@@ -1,0 +1,57 @@
+[
+    {
+      "id": 1,
+      "name": "TrailBlazer 500",
+      "type": "Mountain",
+      "brand": "Speedster",
+      "price": 450000,
+      "gearCount": 21,
+      "electric": false,
+      "availability": true,
+      "image": "https://i.postimg.cc/g0Czd6Yg/bike3.png"
+    },
+    {
+      "id": 2,
+      "name": "RoadRunner Pro",
+      "type": "Road",
+      "brand": "Speedster",
+      "price": 700000,
+      "gearCount": 18,
+      "electric": false,
+      "availability": true,
+      "image": "https://i.postimg.cc/QM28sW8s/bike6.png"
+    },
+    {
+      "id": 3,
+      "name": "HybridX 300",
+      "type": "Hybrid",
+      "brand": "UrbanCycle",
+      "price": 350000,
+      "gearCount": 24,
+      "electric": false,
+      "availability": true,
+      "image": "https://i.postimg.cc/jjpxKJs3/bike5.png"
+    },
+    {
+      "id": 4,
+      "name": "E-Ride 2000",
+      "type": "Electric",
+      "brand": "VoltBikes",
+      "price": 600000,
+      "gearCount": 7,
+      "electric": true,
+      "availability": true,
+      "image": "https://i.postimg.cc/1zkmPN9W/bike2.png"
+    },
+    {
+      "id": 5,
+      "name": "Speedster Mini",
+      "type": "Kids",
+      "brand": "Speedster",
+      "price": 500000,
+      "gearCount": 1,
+      "electric": false,
+      "availability": true,
+      "image": "https://i.postimg.cc/JhDr9QWY/bike1.png"
+    }
+  ]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Bike Zone Launches New Mountain Bike",
+    "description": "The new TrailBlazer 500 is now available with 21 gears and disc brakes.",
+    "date": "2025-11-11",
+    "category": "Sports",
+    "image": "https://example.com/images/trailblazer500.jpg"
+  },
+  {
+    "id": 2,
+    "title": "City Marathon Announced",
+    "description": "The annual city marathon will take place on December 15th.",
+    "date": "2025-11-10",
+    "category": "Events",
+    "image": "https://example.com/images/city-marathon.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Electric Bikes Trending in 2025",
+    "description": "Electric bikes are taking over city commuting faster than expected.",
+    "date": "2025-11-09",
+    "category": "Technology",
+    "image": "https://example.com/images/electric-bikes.jpg"
+  },
+  {
+    "id": 4,
+    "title": "New Helmet Safety Standards Introduced",
+    "description": "Bike helmets now meet enhanced impact protection standards worldwide.",
+    "date": "2025-11-08",
+    "category": "Safety",
+    "image": "https://example.com/images/helmet-safety.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Urban Cycling Infrastructure Expands",
+    "description": "City councils are adding 50 km of new bike lanes this year.",
+    "date": "2025-11-07",
+    "category": "Urban Planning",
+    "image": "https://example.com/images/city-bike-lanes.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Top 10 Bikes for Winter 2025",
+    "description": "Check out the best-performing bikes for cold-weather riding this year.",
+    "date": "2025-11-06",
+    "category": "Reviews",
+    "image": "https://example.com/images/winter-bikes.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Bike Zone Hosts Charity Ride",
+    "description": "Riders raised funds for local schools through a 100 km charity event.",
+    "date": "2025-11-05",
+    "category": "Community",
+    "image": "https://example.com/images/charity-ride.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Mountain Bike Trails Opening Soon",
+    "description": "New mountain bike trails will open in the national park this month.",
+    "date": "2025-11-04",
+    "category": "Adventure",
+    "image": "https://example.com/images/mountain-trails.jpg"
+  }
+]
